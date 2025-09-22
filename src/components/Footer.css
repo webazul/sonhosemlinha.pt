@@ -45,6 +45,10 @@
   margin-bottom: 0.5rem;
 }
 
+.footer-logo img {
+  display: block;
+}
+
 .footer-logo p {
   font-family: 'Handlee', cursive;
   font-size: 0.95rem;
@@ -295,6 +299,11 @@
 
   .footer-about {
     max-width: 100%;
+    text-align: center;
+  }
+
+  .footer-logo img {
+    margin: 0 auto;
   }
 
   .language-selector {

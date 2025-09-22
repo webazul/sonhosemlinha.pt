@@ -76,7 +76,6 @@ function TestimonialsSection() {
 
         <div className="testimonials-cta">
           <h3>{t('testimonials.ctaTitle')}</h3>
-          <p>{t('testimonials.ctaText')}</p>
           <button
             className="btn-primary"
             onClick={() => document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' })}

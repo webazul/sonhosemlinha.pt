@@ -41,23 +41,8 @@ function Footer() {
         <div className="footer-content">
           <div className="footer-section footer-about">
             <div className="footer-logo">
-              <h3>Sonhos em Linha</h3>
+              <img src="./sonhosemlinha-white.png" alt="Sonhos em Linha" style={{ height: '150px' }} />
               <p>{t('footer.description')}</p>
-
-              <div className="language-selector">
-                <RiGlobalLine className="language-icon" />
-                <select
-                  value={i18n.language}
-                  onChange={(e) => changeLanguage(e.target.value)}
-                  className="language-select"
-                  aria-label="Selecionar idioma"
-                >
-                  <option value="pt">Português</option>
-                  <option value="es">Español</option>
-                  <option value="fr">Français</option>
-                  <option value="en">English</option>
-                </select>
-              </div>
             </div>
           </div>
 
@@ -78,7 +63,7 @@ function Footer() {
                   <RiPhoneLine />
                 </span>
                 <div>
-                  <p>+351 900 000 000</p>
+                  <p>+351 910 935 539</p>
                 </div>
               </div>
               <div className="contact-item">
@@ -86,9 +71,24 @@ function Footer() {
                   <RiMailLine />
                 </span>
                 <div>
-                  <p>info@sonhosemlinha.pt</p>
+                  <p>sonhosemlinhapt@gmail.com</p>
                 </div>
               </div>
+            </div>
+
+            <div className="language-selector" style={{ marginTop: '2rem' }}>
+              <RiGlobalLine className="language-icon" />
+              <select
+                value={i18n.language}
+                onChange={(e) => changeLanguage(e.target.value)}
+                className="language-select"
+                aria-label="Selecionar idioma"
+              >
+                <option value="pt">Português</option>
+                <option value="es">Español</option>
+                <option value="fr">Français</option>
+                <option value="en">English</option>
+              </select>
             </div>
           </div>
 

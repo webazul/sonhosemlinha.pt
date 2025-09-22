@@ -10,7 +10,6 @@ function ContactForm() {
     telefone: '',
     email: '',
     servico: '',
-    ocasiao: '',
     dataEvento: '',
     descricao: ''
   })
@@ -39,7 +38,6 @@ function ContactForm() {
         telefone: '',
         email: '',
         servico: '',
-        ocasiao: '',
         dataEvento: '',
         descricao: ''
       })
@@ -62,7 +60,7 @@ function ContactForm() {
             <span className="highlight"> {t('contact.titleHighlight')}</span>
           </h2>
           <p className="form-subtitle">
-            {t('contact.subtitle')}
+            {/* {t('contact.subtitle')} */}
           </p>
         </div>
 
@@ -79,7 +77,7 @@ function ContactForm() {
                   <p>{t('contact.freeConsultationDesc')}</p>
                 </div>
               </div>
-              <div className="info-item">
+              {/* <div className="info-item">
                 <div className="info-icon">
                   <RiRulerLine />
                 </div>
@@ -87,7 +85,7 @@ function ContactForm() {
                   <h4>{t('contact.exactMeasures')}</h4>
                   <p>{t('contact.exactMeasuresDesc')}</p>
                 </div>
-              </div>
+              </div> */}
               <div className="info-item">
                 <div className="info-icon">
                   <RiPaintBrushLine />
@@ -156,36 +154,17 @@ function ContactForm() {
               />
             </div>
 
-            <div className="form-row">
-              <div className="form-group">
-                <label htmlFor="servico">{t('contact.serviceLabel')}</label>
-                <select
-                  id="servico"
-                  name="servico"
-                  value={formData.servico}
-                  onChange={handleChange}
-                  required
-                >
-                  <option value="">{t('contact.serviceDefault')}</option>
-                  <option value="vestido-noiva">{t('contact.serviceWedding')}</option>
-                  <option value="roupa-social">{t('contact.serviceFormal')}</option>
-                  <option value="vestido-festa">{t('contact.serviceParty')}</option>
-                  <option value="roupa-casual">{t('contact.serviceCasual')}</option>
-                  <option value="ajustes">{t('contact.serviceAlterations')}</option>
-                  <option value="outro">{t('contact.serviceOther')}</option>
-                </select>
-              </div>
-              <div className="form-group">
-                <label htmlFor="ocasiao">{t('contact.occasionLabel')}</label>
-                <input
-                  type="text"
-                  id="ocasiao"
-                  name="ocasiao"
-                  value={formData.ocasiao}
-                  onChange={handleChange}
-                  placeholder={t('contact.occasionPlaceholder')}
-                />
-              </div>
+            <div className="form-group">
+              <label htmlFor="servico">{t('contact.serviceLabel')}</label>
+              <input
+                type="text"
+                id="servico"
+                name="servico"
+                value={formData.servico}
+                onChange={handleChange}
+                required
+                placeholder={t('contact.servicePlaceholder')}
+              />
             </div>
 
             <div className="form-group">

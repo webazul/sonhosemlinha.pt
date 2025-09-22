@@ -10,7 +10,7 @@ function PortfolioSection() {
     { id: 'noiva', label: t('portfolio.filterWedding') },
     { id: 'festa', label: t('portfolio.filterParty') },
     { id: 'social', label: t('portfolio.filterFormal') },
-    { id: 'casual', label: t('portfolio.filterCasual') }
+    // { id: 'casual', label: t('portfolio.filterCasual') }
   ]
 
   const portfolioItems = [

@@ -7,7 +7,7 @@ function WhatsAppWidget() {
   const { t } = useTranslation()
   const [isExpanded, setIsExpanded] = useState(false)
 
-  const whatsappNumber = "+351900000000" // Substituir pelo número real
+  const whatsappNumber = "+351910935539"
   const defaultMessage = t('whatsapp.defaultMessage')
 
   const openWhatsApp = () => {

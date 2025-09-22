@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import './ServicesSection.css'
-import { RiUser2Line, RiScissorsLine, RiPencilRulerLine } from 'react-icons/ri'
+import { RiUser2Line, RiScissorsLine } from 'react-icons/ri'
 
 function ServicesSection() {
   const { t } = useTranslation()
@@ -17,12 +17,6 @@ function ServicesSection() {
       description: t('services.customClothingDesc'),
       features: [t('services.feature5'), t('services.feature6'), t('services.feature7'), t('services.feature8')],
       icon: RiScissorsLine
-    },
-    {
-      title: t('services.alterations'),
-      description: t('services.alterationsDesc'),
-      features: [t('services.feature9'), t('services.feature10'), t('services.feature11'), t('services.feature12')],
-      icon: RiPencilRulerLine
     }
   ]
 
