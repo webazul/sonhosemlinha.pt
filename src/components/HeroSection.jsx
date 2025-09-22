@@ -36,7 +36,7 @@ function HeroSection() {
             muted
             playsInline
           >
-            <source src="/hero-session-sonhos-em-linha.mp4" type="video/mp4" />
+            <source src="./hero-session-sonhos-em-linha.mp4" type="video/mp4" />
             O seu navegador não suporta reprodução de vídeo.
           </video>
         </div>

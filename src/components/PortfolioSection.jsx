@@ -14,15 +14,15 @@ function PortfolioSection() {
   ]
 
   const portfolioItems = [
-    { id: 1, category: 'noiva', title: t('portfolio.weddingClassic'), image: '1.png' },
-    { id: 2, category: 'noiva', title: t('portfolio.weddingModern'), image: '2.png' },
+    { id: 1, category: 'noiva', title: t('portfolio.weddingClassic'), image: './1.png' },
+    { id: 2, category: 'noiva', title: t('portfolio.weddingModern'), image: './2.png' },
     { id: 3, category: 'festa', title: t('portfolio.partyElegant') },
     { id: 4, category: 'festa', title: t('portfolio.partyGala') },
     { id: 5, category: 'social', title: t('portfolio.formalSuit') },
     { id: 6, category: 'social', title: t('portfolio.formalBlazer') },
     { id: 7, category: 'casual', title: t('portfolio.casualChic') },
     { id: 8, category: 'casual', title: t('portfolio.casualBlouse') },
-    { id: 9, category: 'noiva', title: t('portfolio.weddingBoho'), image: '3.png' }
+    { id: 9, category: 'noiva', title: t('portfolio.weddingBoho'), image: './3.png' }
   ]
 
   const filteredItems = portfolioItems.filter(item => item.category === activeCategory)
@@ -61,7 +61,7 @@ function PortfolioSection() {
               <div className="portfolio-image">
                 {item.image ? (
                   <img
-                    src={`/${item.image}`}
+                    src={item.image}
                     alt={item.title}
                     className="portfolio-img"
                   />

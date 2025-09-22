@@ -9,7 +9,7 @@ function AboutSection() {
       <div className="about-container">
         <div className="about-image">
           <img
-            src="/sonhos-em-linha-2.png"
+            src="./sonhos-em-linha-2.png"
             alt="Atelier Sonhos em Linha - Sobre nós"
             className="about-img"
           />
